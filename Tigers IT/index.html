@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TigerTech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="wrapper">
+
+    <!-- HEADER -->
+    <header>
+        <h1><a href="#home">TigerTech Solutions</a></h1>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TIGER HERO IMAGE -->
+    <div id="homehero"></div>
+
+    <!-- HOME -->
+    <main id="home">
+        <h2>Reliable IT. Simple Solutions.</h2>
+
+        <p>
+            <span class="company">TigerTech Solutions</span>
+            We are the #1 choice for affordable and reliable IT services for individuals
+            and small businesses. Our experienced technicians are dedicated to providing
+            personalized support and solutions tailored to your needs.
+        </p>
+
+        <p>
+            Whether you need help setting up devices, managing systems, or fixing
+            everyday technical issues, we offer practical and affordable services.
+        </p>
+    </main>
+
+    <!-- SERVICES -->
+    <main id="services">
+        <h2>Need IT Services?</h2>
+        <button id="toggleServices">Show/Hide Services</button>
+
+        <ul id="serviceList">
+            <li>IT Support and Troubleshooting</li>
+            <li>Cybersecurity and System Protection</li>
+            <li>Email and Cloud Setup</li>
+            <li>Device Configuration and Maintenance</li>
+        </ul>
+    </main>
+
+    <!-- CONTACT -->
+    <div id="contact">
+        <strong><span class="company">TigerTech Solutions</span></strong><br><br>
+        Email: tigertech@email.com<br>
+        Phone: (555) 123-4567<br><br>
+
+        <form id="contactForm">
+            <label>
+                Name:<br>
+                <input type="text" id="name" required>
+            </label>
+
+            <label>
+                Request:<br>
+                <textarea id="request" rows="4" required></textarea>
+            </label>
+
+            <input type="submit" value="Submit Request">
+        </form>
+
+        <p id="formResult"></p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        Copyright &copy; 2026 TigerTech Solutions<br><br>
+        <a href="mailto:yourname@mail.swu.edu">yourname@mail.swu.edu</a>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

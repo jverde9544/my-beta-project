@@ -1,0 +1,125 @@
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+#wrapper {
+    width: 80%;
+    margin: auto;
+    background-color: #ffffff;
+}
+
+/* Header */
+header {
+    background-color: #3a4f7a;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    background-color: #e3e8f0;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* HERO IMAGE */
+#homehero {
+    height: 350px;
+    background-image: url("IT-Tiger.jpg"); /* Must match your file name */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+#home {
+    max-width: 800px;
+    margin: 0 auto;     /* centers the section */
+    text-align: center; /* centers the text */
+}
+
+#services {
+    max-width: 800px;
+    margin: 40px auto;      /* centers + adds space above/below */
+    text-align: center;
+    padding: 20px;
+    background-color: #eef2fa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #3a4f7a;
+}
+
+.company {
+    font-weight: bold;
+}
+
+/* Services list (hidden by default) */
+#serviceList {
+    display: none;
+    margin-top: 10px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 12px;
+    background-color: #3a4f7a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f3e63;
+}
+
+/* Contact */
+#contact {
+    padding: 20px;
+    background-color: #eef2fa;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #e3e8f0;
+    font-size: 0.9em;
+}
